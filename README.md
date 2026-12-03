@@ -26,7 +26,7 @@ The demo is preloaded with four months of sample data, so every chart and insigh
 
 ### Calendar and planning
 - **Day and week views.** The week view gives the overview; the day view shows each block with its project, time and note.
-- **Two lanes per day: dashed blocks for **planned** time, solid blocks for **tracked** time. Plan and reality sit side by side.
+- **Two lanes per day:** light outlined blocks for **planned** time, solid blocks for **tracked** time. Plan and reality sit side by side.
 - **Tap to plan.** Tap an empty slot to plan a block at that time.
 - **Recurring plans.** Repeat a block every day, on weekdays or weekly, for 2 to 12 weeks, and delete a series from any point onward.
 - **Start from the plan.** Today's planned blocks can start the timer directly, and the next planned block appears at the top of the screen.

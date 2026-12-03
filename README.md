@@ -4,9 +4,9 @@
 
 Tally started as a personal tool. I was looking for a simple alternative to time trackers like Toggl and Boosted: something that lets me start a timer with one tap, see where my week actually went, and keep an eye on small daily habits such as drinking enough water. Over time it grew into a small planning tool that compares what I planned with what I actually did.
 
-**Live demo:** [add your GitHub Pages link here]
+**Live demo:** https://emrecemissi.github.io/Tally/
 
-The demo is preloaded with four months of sample data, so every chart and insight is filled from the first visit. Anything you change is saved only in your own browser, and **Reset demo** restores the sample data.
+The demo is preloaded with four months of sample data, so every chart and insight is filled from the first visit. A short "Try the demo" card on the first screen walks new visitors through the main features. Anything you change is saved only in your own browser, and **Reset** restores the sample data.
 
 ---
 
@@ -25,7 +25,8 @@ The demo is preloaded with four months of sample data, so every chart and insigh
 - **7-day history** on every tracker card.
 
 ### Calendar and planning
-- **Week calendar** with two lanes per day: dashed blocks for **planned** time, solid blocks for **tracked** time. Plan and reality sit side by side.
+- **Day and week views.** The week view gives the overview; the day view shows each block with its project, time and note.
+- **Two lanes per day: dashed blocks for **planned** time, solid blocks for **tracked** time. Plan and reality sit side by side.
 - **Tap to plan.** Tap an empty slot to plan a block at that time.
 - **Recurring plans.** Repeat a block every day, on weekdays or weekly, for 2 to 12 weeks, and delete a series from any point onward.
 - **Start from the plan.** Today's planned blocks can start the timer directly, and the next planned block appears at the top of the screen.
@@ -46,9 +47,10 @@ The demo is preloaded with four months of sample data, so every chart and insigh
 - **CSV export** of tracked time, plans and tracker values (available in the hosted Claude version of the demo).
 
 ### Design
-- Mobile first and usable with one hand; works as a home-screen shortcut.
+- Four tabs: **Today** (timer, projects and daily trackers), **Calendar**, **Overview** and **Insights**. Each tab has its own link, e.g. `#calendar`.
+- Mobile first and usable with one hand, with a two-column layout on wider screens.
 - Light and dark mode that follows the system setting.
-- Every project and tracker keeps its own colour across tiles, calendar and charts.
+- Soft pastel palette; every project and tracker keeps its own colour across tiles, calendar and charts.
 
 ---
 
